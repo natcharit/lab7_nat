@@ -19,5 +19,5 @@ int main(){
     }
     cout << "Bad password.";
 
-  return 0;
+  return 0;    
 }
