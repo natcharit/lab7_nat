@@ -2,20 +2,20 @@
 using namespace std;
 
 int main(){
-    int num, evenCount = 0, oddCount = 0;
+    int num, even = 0, odd = 0;
     cout << "Enter an integer: ";
     cin >> num ;
     while (num != 0){
         if (num % 2 == 0){
-            evenCount++;
+            even++;
         } 
         else {
-            oddCount++;
+            odd++;
         }
         cout << "Enter an integer: ";
         cin >> num ;
     }
-    cout << "#Even numbers = " << evenCount << endl;
-    cout << "#Odd numbers = " << oddCount << endl;
+    cout << "#Even numbers = " << even << endl;
+    cout << "#Odd numbers = " << odd << endl;
     return 0;
 }
